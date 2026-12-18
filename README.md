@@ -103,7 +103,7 @@ flowchart TD
 
 | Certification | Status |
 |---|---|
-| AWS Certified Cloud Practitioner | Achieved |
+| AWS Academy Cloud Foundations | Course completed |
 | Cisco CCNA 200-301 | In progress |
 
 ## 🤝 Connect With Me
